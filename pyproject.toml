@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdfixer"
+version = "1.0.0"
+description = "Add bookmarks and clickable links to your copy of a PDF, from a small navigation file (JSON)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["pikepdf>=8", "pypdfium2>=4.20"]
+keywords = ["pdf", "bookmarks", "links", "outline", "table of contents"]
+
+[project.scripts]
+pdfixer = "pdfixer:main"
+
+[tool.setuptools]
+py-modules = ["pdfixer"]
