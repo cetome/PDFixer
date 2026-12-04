@@ -42,8 +42,7 @@ standards body adds do not matter: copies from different bodies should fit
 as long as the pages of the standard itself are the same. If yours is
 refused, please open an issue.
 
-Missing a standard (EN 40000-1-3, the EN 40000 vertical standards, EN 18031,
-…)? Open an issue.
+Missing a standard? Navigation file not working? Open an issue.
 
 ## Legal
 
