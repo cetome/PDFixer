@@ -42,8 +42,6 @@ standards body adds do not matter: copies from different bodies should fit
 as long as the pages of the standard itself are the same. If yours is
 refused, please open an issue.
 
-Missing a standard? Navigation file not working? Open an issue.
-
 ## Legal
 
 PDFixer is fully legal.
