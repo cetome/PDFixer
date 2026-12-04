@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pdfixer"
 version = "1.0.0"
-description = "Add bookmarks and clickable links to your copy of a PDF, from a small navigation file (JSON)."
+description = "Add bookmarks and clickable links to your own copy of the CRA harmonised standards EN 40000-1-1 and EN 40000-1-2 (or any PDF)."
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 dependencies = ["pikepdf>=8", "pypdfium2>=4.20"]
-keywords = ["pdf", "bookmarks", "links", "outline", "table of contents"]
+keywords = ["pdf", "bookmarks", "links", "outline", "table of contents", "CRA", "Cyber Resilience Act", "EN 40000", "EN 40000-1-1", "EN 40000-1-2", "harmonised standards"]
 
 [project.scripts]
 pdfixer = "pdfixer:main"
